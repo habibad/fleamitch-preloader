@@ -1,0 +1,51 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow: hidden; /* Prevent scrolling during animation */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#preloader {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+#welcome-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px; /* Gap between the 4 words */
+}
+
+.word-wrapper {
+  display: flex;
+  gap: 3px; /* Gap between individual letters */
+}
+
+.letter-img {
+  width: 80px; /* Adjust size as needed */
+  height: auto;
+  object-fit: contain;
+  /* Shuru te invisible thakbe GSAP handle korbe */
+}
+
+#main-content {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: #f4f4f4;
+}
